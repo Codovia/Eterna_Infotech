@@ -3,12 +3,7 @@ import React from "react";
 const NavbarBrand = () => {
   return (
     <div className="d-flex align-items-center gap-2">
-      <img
-        src="../../../public/Free-PlaceHolder-Logo.jpg"
-        alt="logo"
-        width="32"
-        height="32"
-      />
+      <img src="./Free-PlaceHolder-Logo.jpg" alt="logo" height="32" />
       {/*<span className="fw-bold fs-5">PollPulse</span>*/}
     </div>
   );

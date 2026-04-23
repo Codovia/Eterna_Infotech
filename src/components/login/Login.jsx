@@ -1,15 +1,24 @@
-import React from "react";
-import Navbar from "../Navbar/Navbar";
+import React from 'react';
+import Navbar from '../Navbar/Navbar';
+import LoginHeader from './LoginHeader';
 
 const Login = () => {
   return (
     <>
-      <Navbar />
-      {/* <div className="container d-flex justify-content-center align-items-center vh-100">
+    <Navbar/>
+    <div className="container d-flex justify-content-center align-items-center vh-100">
 
-    </div> */}
+        <div className='card shadow login-card'>
+
+            <LoginHeader/>
+
+
+        </div>
+
+    </div>
+    
     </>
-  );
-};
+  )
+}
 
-export default Login;
+export default Login
