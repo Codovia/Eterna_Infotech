@@ -1,15 +1,22 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import "./App.css";
+import { useState } from "react";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Router,
+  Navigate,
+} from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
+
+import "./App.css";
 
 function App() {
   return (
-    <Router>
+    <BrowserRouter>
       <Routes>
         <Route key="login" path="/login" element={<LoginPage />} />
       </Routes>
-    </Router>
+    </BrowserRouter>
   );
 }
 
